@@ -27,3 +27,7 @@ TODO...
 ## Highlight
 
 TODO...
+
+## Rename
+
+![Rename](images/XMLRenameDemo.gif)
