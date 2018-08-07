@@ -26,7 +26,7 @@ TODO...
 
 ## Highlight
 
-TODO...
+![Rename](images/XMLHighlightDemo.gif)
 
 ## Rename
 
