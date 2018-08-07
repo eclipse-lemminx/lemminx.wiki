@@ -14,7 +14,7 @@ TODO...
 
 ## Document Symbols
 
-TODO...
+![Document Symbols](images/XMLDocumentSymbolsInOutline.png)
 
 ## Hover
 
@@ -26,7 +26,7 @@ TODO...
 
 ## Highlight
 
-![Rename](images/XMLHighlightDemo.gif)
+![Highlight](images/XMLHighlightDemo.gif)
 
 ## Rename
 
