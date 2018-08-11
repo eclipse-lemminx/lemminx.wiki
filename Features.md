@@ -1,28 +1,8 @@
 # Features
 
-## Validation
-
-TODO...
-
-## Completion
-
-TODO...
-
-## Hover
-
-TODO...
-
 ## Document Symbols
 
 ![Document Symbols](images/XMLDocumentSymbolsInOutline.png)
-
-## Hover
-
-TODO...
-
-## Format
-
-TODO...
 
 ## Highlight
 
@@ -31,3 +11,23 @@ TODO...
 ## Rename
 
 ![Rename](images/XMLRenameDemo.gif)
+
+## Folding
+
+![Folding](images/XMLFoldingDemo.png)
+
+## Validation
+
+TODO the demo...
+
+## Completion
+
+TODO the demo...
+
+## Hover
+
+TODO the demo...
+
+## Format
+
+TODO the demo...
