@@ -14,7 +14,13 @@
 
 ## Folding
 
-![Folding](images/XMLFoldingDemo.png)
+XML folding of tag is done:
+
+![Folding](images/XMLFoldingDemo.gif)
+
+You can use too `<!-- #region -->`, `<!-- #endregion -->` to manage your custom folding ranges:
+
+![Folding with region](images/XMLFoldingWithRegion.png)
 
 ## Validation
 
