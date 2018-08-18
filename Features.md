@@ -28,7 +28,9 @@ TODO -> https://github.com/angelozerr/lsp4xml/issues/54
    
 ![XML Completion based onXSD](images/XMLCompletionBasedonXSD.png)   
  
-  * Emmet 
+  * Emmet
+  
+![](images/EmmetDemo.gif)   
 
 ## Document Symbols
 
