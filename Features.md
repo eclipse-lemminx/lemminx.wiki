@@ -28,7 +28,23 @@ TODO the demo...
 
 ## Completion
 
-TODO the demo...
+Completion is available for:
+
+ * close element
+ 
+![](images/XMLCompletionCloseTag.png)
+ 
+ * #region and #endregion
+ 
+TODO -> https://github.com/angelozerr/lsp4xml/issues/54
+ 
+ * with extensions:
+ 
+   * based on XML Schema
+   
+![XML Completion based onXSD](images/XMLCompletionBasedonXSD.png)   
+ 
+  * Emmet 
 
 ## Hover
 
