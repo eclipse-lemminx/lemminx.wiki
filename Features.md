@@ -36,4 +36,6 @@ TODO the demo...
 
 ## Format
 
-TODO the demo...
+Here a demo with XML formating:
+
+![Formatting](images/XMLFormattingDemo.gif)
