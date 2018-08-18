@@ -1,5 +1,35 @@
 # Features
 
+## Validation
+
+ * Syntax XML validation
+ 
+![](images/XMLSyntaxValidation.png)
+ 
+ * with extension (XML Schema, DTD validation)
+
+![](images/XMLSchemaValidation.png)
+
+## Completion
+
+Completion is available for:
+
+ * close element
+ 
+![](images/XMLCompletionCloseTag.png)
+ 
+ * #region and #endregion
+ 
+TODO -> https://github.com/angelozerr/lsp4xml/issues/54
+ 
+ * with extensions:
+ 
+   * based on XML Schema
+   
+![XML Completion based onXSD](images/XMLCompletionBasedonXSD.png)   
+ 
+  * Emmet 
+
 ## Document Symbols
 
 ![Document Symbols](images/XMLDocumentSymbolsInOutline.png)
@@ -22,33 +52,11 @@ You can use too `<!-- #region -->`, `<!-- #endregion -->` to manage your custom 
 
 ![Folding with region](images/XMLFoldingWithRegion.png)
 
-## Validation
-
-TODO the demo...
-
-## Completion
-
-Completion is available for:
-
- * close element
- 
-![](images/XMLCompletionCloseTag.png)
- 
- * #region and #endregion
- 
-TODO -> https://github.com/angelozerr/lsp4xml/issues/54
- 
- * with extensions:
- 
-   * based on XML Schema
-   
-![XML Completion based onXSD](images/XMLCompletionBasedonXSD.png)   
- 
-  * Emmet 
-
 ## Hover
 
-TODO the demo...
+Only with extension (like XML Schema)
+
+![XML Schema Hover](images/XMLSchemaHover.png)
 
 ## Format
 
