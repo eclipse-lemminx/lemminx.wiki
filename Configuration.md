@@ -21,6 +21,10 @@ Settings on initialize or changed must follow those JSON options:
   "logs": {
     "client": true,
     "file": null
+  },
+  "format": {
+    "lineWidth": null
+    ...
   }
 }
 ```
@@ -43,7 +47,12 @@ Here a sample of JSON request message for "initialize":
       ],
       "logs": {
         "client": true
+      },
+      "format": {
+        "lineWidth": 75,
+        "indentationSize": 2
       }
+  }
     }
     ...
 }
@@ -63,3 +72,19 @@ Here a sample of JSON request message for "initialize":
 
  * client: true if LSP message must be sent to the client when logging.
  * file : file path of the logging.
+
+### Formatting
+
+```json
+{
+  "format": {
+    "lineWidth": 75,
+    "indentUsingSpaces": true,
+    "indentationSize": 2
+  }
+}
+```
+
+ * lineWidth: max amount of characters in a line
+ * indentUsingSpaces: use spaces to indent instead of tab
+ * indentationSize : amount of spaces when indentUsingSpaces is true
