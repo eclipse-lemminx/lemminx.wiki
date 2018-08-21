@@ -24,7 +24,9 @@ Settings on initialize or changed must follow those JSON options:
   },
   "format": {
     "lineWidth": null
-    ...
+    .
+    .
+    .
   }
 }
 ```
@@ -45,6 +47,7 @@ Here a sample of JSON request message for "initialize":
         "catalog.xml",
         "catalog2.xml"
       ],
+      ...
       "logs": {
         "client": true
       },
@@ -53,8 +56,6 @@ Here a sample of JSON request message for "initialize":
         "indentationSize": 2
       }
   }
-    }
-    ...
 }
 ```
 
