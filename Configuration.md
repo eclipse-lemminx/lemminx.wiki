@@ -75,10 +75,13 @@ Here a sample of JSON request message for "initialize":
 
 ```json
 {
+  ...
   "format": {
     "lineWidth": 75,
     "indentUsingSpaces": true,
     "indentationSize": 2
+
+    TODO: ADD OTHER FORMATTING OPTIONS
   }
 }
 ```
