@@ -65,3 +65,9 @@ Only with extension (like XML Schema)
 Here a demo with XML formating:
 
 ![Formatting](images/XMLFormattingDemo.gif)
+
+## Code Action
+
+Here a demo with close tag fix:
+
+![Close Tag Fix Demo](images/CloseTagFixDemo.gif)
