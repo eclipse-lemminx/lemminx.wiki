@@ -96,7 +96,7 @@ Here a sample which associate the Eclipse file `.project` file with the XML Sche
 }
 ```
 
-With this assocoiation, you benefit with validation and completion for file `.project` 
+With this association, you benefit with validation and completion for file `.project` 
 
 ![XML File Associations](images/XMLFileAssociations.png)
 
