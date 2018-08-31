@@ -71,6 +71,17 @@ Here a sample of JSON request message for "initialize":
  * client: true if LSP message must be sent to the client when logging.
  * file : file path of the logging.
 
+### Catalog
+
+```json
+{
+  "catalogs": [
+      "catalog.xml",
+      "catalog2.xml"
+  ]
+}
+```
+
 ### Formatting
 
 ```json
