@@ -75,7 +75,7 @@ Here a sample of JSON request message for "initialize":
 
 ```json
 {
-  "fileAsso": [
+  "catalogs": [
       "catalog.xml",
       "catalog2.xml"
   ]
@@ -94,7 +94,7 @@ Here a sample which associate the Eclipse file `.project` file with the XML Sche
         "pattern": ".project"
     }]
 }
-```json
+```
 
 With this assocoiation, you benefit with validation and completion for file `.project` altough it doesn't declare DTD or XMl Schema:
 
