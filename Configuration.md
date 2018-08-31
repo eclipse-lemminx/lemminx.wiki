@@ -75,11 +75,53 @@ Here a sample of JSON request message for "initialize":
 
 ```json
 {
-  "catalogs": [
+  "fileAsso": [
       "catalog.xml",
       "catalog2.xml"
   ]
 }
+```
+### File Associations
+
+You can associate an XML file pattern with a XML Schema to use. It gives you the capability to benefit with validation and completion based on XML Schema without declaring it in your XML file.
+
+Here a sample which associate the Eclipse file `.project` file with the XML Schema [projectDescription.xsd](https://github.com/angelozerr/lsp4xml/blob/master/org.eclipse.lsp4xml/src/test/resources/xsd/projectDescription.xsd)
+
+```json
+{
+    "fileAssociations": [{
+        "systemId": "C:\\org.eclipse.lsp4xml\\src\\test\\resources\\xsd\\projectDescription.xsd",
+        "pattern": ".project"
+    }]
+}
+```json
+
+With this assocoiation, you benefit with validation and completion for file `.project` altough it doesn't declare DTD or XMl Schema:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<projectDescription>
+	<name>org.eclipse.lsp4xml</name>
+	<comment></comment>
+	<projects>
+	</projects>
+	<buildSpec>
+		<buildCommand>
+			<name>org.eclipse.jdt.core.javabuilder</name>
+			<arguments>
+			</arguments>
+		</buildCommand>
+		<buildCommand>
+			<name>org.eclipse.m2e.core.maven2Builder</name>
+			<arguments>
+			</arguments>
+		</buildCommand>
+	</buildSpec>
+	<natures>
+		<nature>org.eclipse.jdt.core.javanature</nature>
+		<nature>org.eclipse.m2e.core.maven2Nature</nature>
+	</natures>
+</projectDescription>
 ```
 
 ### Formatting
