@@ -95,6 +95,11 @@ Here a sample which associate the Eclipse file `.project` file with the XML Sche
     }]
 }
 ```
+fileAssociations  is an array of association:
+
+ * systemId: file path of the XML Schema, DTD
+ * pattern: file name pattern where you can use '*', '?' (it uses java 7 glob NIO)
+ 
 
 With this association, you benefit with validation and completion for file `.project` 
 
