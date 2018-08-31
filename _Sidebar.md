@@ -1,3 +1,3 @@
 - [Configuration](Configuration)
 - [Features](Features)
-- [LSPExtensions](Language Server Protocol Extensions)
+- [Language Server Protocol Extensions](LSPExtensions)
