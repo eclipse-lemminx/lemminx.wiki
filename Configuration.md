@@ -96,7 +96,11 @@ Here a sample which associate the Eclipse file `.project` file with the XML Sche
 }
 ```
 
-With this assocoiation, you benefit with validation and completion for file `.project` altough it doesn't declare DTD or XMl Schema:
+With this assocoiation, you benefit with validation and completion for file `.project` 
+
+![XML File Associations](images/XMLFileAssociations.png)
+
+although it doesn't declare DTD or XMl Schema:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
