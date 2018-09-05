@@ -145,6 +145,10 @@ In the LSP, the following options are given by [FormattingOptions](https://micro
 
 
 #### All Formatting Options
+
+*It is not necessary to include each option, missing options while be set
+to a default value show below.
+
 ```json
 {
   ...
