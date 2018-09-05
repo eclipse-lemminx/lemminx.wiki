@@ -23,8 +23,8 @@ Settings on initialize or changed must follow those JSON options:
     "file": null
   },
   "format": {
-    "tabSize": 4
-    
+    "exampleFormat1": true,
+    "exampleFormat2": 3
     All options listed below
   }
 }
@@ -136,22 +136,21 @@ although it doesn't declare DTD or XMl Schema:
 
 ### Formatting
 
+  ## Excluded
+    In the LSP, the following options are given by [FormattingOptions](https://microsoft.github.io/language-server-protocol/specification#textDocument_formatting) so it is not necessary to pass these as configurations
+     * **insertSpaces**: indent using spaces
+     * **tabSize**: amount of spaces to indent by if insertSpaces == true
 ```json
 {
   ...
   "format": {
-    "insertSpaces": true,
-    "tabSize": 2,
-    "splitAttributes": false,
+    "splitAttributes": false
     "joinCDATALines": false,
     "joinCommentLines": false,
     "formatComments": true,
   }
 }
 ```
-
- * **insertSpaces**: indent using spaces
- * **tabSize**: amount of spaces to indent by if insertSpaces == true
  * **splitAttributes**: each attribute is formatted onto new line
  * **joinCDATALines**: content inside CDATA is normalized
  * **joinCommentLines**: content inside comment is normalized
