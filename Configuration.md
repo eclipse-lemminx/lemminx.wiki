@@ -136,10 +136,10 @@ although it doesn't declare DTD or XMl Schema:
 
 ### Formatting
 
-  #### Excluded
-    In the LSP, the following options are given by [FormattingOptions](https://microsoft.github.io/language-server-protocol/specification#textDocument_formatting) so it is not necessary to pass these as configurations
-     * **insertSpaces**: indent using spaces
-     * **tabSize**: amount of spaces to indent by if insertSpaces == true
+#### Excluded
+In the LSP, the following options are given by [FormattingOptions](https://microsoft.github.io/language-server-protocol/specification#textDocument_formatting) so it is not necessary to pass these as configurations
+* **insertSpaces**: indent using spaces
+* **tabSize**: amount of spaces to indent by if insertSpaces == true
 
 ```json
 {
