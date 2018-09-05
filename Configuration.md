@@ -50,8 +50,8 @@ Here a sample of JSON request message for "initialize":
         "client": true
       },
       "format": {
-        "lineWidth": 75,
-        "indentationSize": 2
+        "joinCommentLines": false,
+        "formatComments": true
       }
   }
 }
@@ -136,10 +136,12 @@ although it doesn't declare DTD or XMl Schema:
 
 ### Formatting
 
+
 #### Excluded
 In the LSP, the following options are given by [FormattingOptions](https://microsoft.github.io/language-server-protocol/specification#textDocument_formatting) so it is not necessary to pass these as configurations
 * **insertSpaces**: indent using spaces
 * **tabSize**: amount of spaces to indent by if insertSpaces == true
+
 
 
 #### All Formatting Options
@@ -147,10 +149,10 @@ In the LSP, the following options are given by [FormattingOptions](https://micro
 {
   ...
   "format": {
-    "splitAttributes": false
+    "splitAttributes": false,
     "joinCDATALines": false,
     "joinCommentLines": false,
-    "formatComments": true,
+    "formatComments": true
   }
 }
 ```
