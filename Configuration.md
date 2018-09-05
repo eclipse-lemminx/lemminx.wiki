@@ -149,9 +149,9 @@ although it doesn't declare DTD or XMl Schema:
 }
 ```
 
- * insertSpaces: indent using spaces
- * tabSize: amount of spaces to indent by if insertSpaces == true
- * splitAttributes: each attribute is formatted onto new line
- * joinCDATALines: content inside CDATA is normalized
- * joinCommentLines: content inside comment is normalized
- * formatComments: keep comment in relative position 
+ * **insertSpaces**: indent using spaces
+ * **tabSize**: amount of spaces to indent by if insertSpaces == true
+ * **splitAttributes**: each attribute is formatted onto new line
+ * **joinCDATALines**: content inside CDATA is normalized
+ * **joinCommentLines**: content inside comment is normalized
+ * **formatComments**: keep comment in relative position 
