@@ -141,6 +141,8 @@ In the LSP, the following options are given by [FormattingOptions](https://micro
 * **insertSpaces**: indent using spaces
 * **tabSize**: amount of spaces to indent by if insertSpaces == true
 
+
+#### All Formatting Options
 ```json
 {
   ...
