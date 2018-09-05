@@ -58,11 +58,14 @@ Here a sample of JSON request message for "initialize":
 
 ### Logging
 
+* Only send 'file' on initialization
+
 ```json
 {
   ...
   "logs": {
     "client": true
+    "file": "path/to/file"
   }
 }
 ```
