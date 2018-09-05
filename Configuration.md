@@ -19,8 +19,7 @@ Settings on initialize or changed must follow those JSON options:
     "catalog2.xml"
   ],
   "logs": {
-    "client": true,
-    "file": null
+    "client": true
   },
   "format": {
     "exampleFormat1": true,
@@ -63,8 +62,7 @@ Here a sample of JSON request message for "initialize":
 {
   ...
   "logs": {
-    "client": true,
-    "file": null
+    "client": true
   }
 }
 ```
