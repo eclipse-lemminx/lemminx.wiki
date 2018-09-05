@@ -23,7 +23,7 @@ Settings on initialize or changed must follow those JSON options:
     "file": null
   },
   "format": {
-    "lineWidth": null
+    "tabSize": 4
     ...
   }
 }
