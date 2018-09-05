@@ -24,7 +24,7 @@ Settings on initialize or changed must follow those JSON options:
   },
   "format": {
     "tabSize": 4
-    ...
+    **All options listed below**
   }
 }
 ```
