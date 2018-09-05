@@ -139,15 +139,19 @@ although it doesn't declare DTD or XMl Schema:
 {
   ...
   "format": {
-    "lineWidth": 75,
-    "indentUsingSpaces": true,
-    "indentationSize": 2
-
-    TODO: ADD OTHER FORMATTING OPTIONS
+    "insertSpaces": true,
+    "tabSize": 2,
+    "splitAttributes": false,
+    "joinCDATALines": false,
+    "joinCommentLines": false,
+    "formatComments": true,
   }
 }
 ```
 
- * lineWidth: max amount of characters in a line
- * indentUsingSpaces: use spaces to indent instead of tab
- * indentationSize : amount of spaces when indentUsingSpaces is true
+ * insertSpaces: indent using spaces
+ * tabSize: amount of spaces to indent by if insertSpaces == true
+ * splitAttributes: each attribute is formatted onto new line
+ * joinCDATALines: content inside CDATA is normalized
+ * joinCommentLines: content inside comment is normalized
+ * formatComments: keep comment in relative position 
