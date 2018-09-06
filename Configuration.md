@@ -29,7 +29,8 @@ Settings on changed must follow this JSON format:
 }
 ```
 Settings on initialization will be the same as above but
-will additionally be nested in a JSON with key = "settings"
+will additionally be nested in a JSON with 
+key = "settings"
 
 Here a sample of JSON request message for "initialize": 
 
