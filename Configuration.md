@@ -56,7 +56,8 @@ Here a sample of JSON request message for "initialize":
         "format": {
           "joinCommentLines": false,
           "formatComments": true
-       }
+        }
+      }
     }
   }
 }
