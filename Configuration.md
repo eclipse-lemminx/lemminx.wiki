@@ -10,7 +10,7 @@ TODO...
 
 ## Settings
 
-Settings on initialize or changed must follow those JSON options:
+Settings on changed must follow this JSON format:
 
 ```json
 {
@@ -28,6 +28,8 @@ Settings on initialize or changed must follow those JSON options:
   }
 }
 ```
+Settings on initialization will be the same as above but
+will additionally be nested in a JSON with key = "settings"
 
 Here a sample of JSON request message for "initialize": 
 
@@ -41,17 +43,19 @@ Here a sample of JSON request message for "initialize":
     "rootPath": "test/",
     "rootUri": "/test/",
     "initializationOptions": {
-      "catalogs": [
-        "catalog.xml",
-        "catalog2.xml"
-      ],
-      "logs": {
-        "client": true
-      },
-      "format": {
-        "joinCommentLines": false,
-        "formatComments": true
-      }
+      "settings": {
+        "catalogs": [
+          "catalog.xml",
+          "catalog2.xml"
+        ],
+        "logs": {
+          "client": true
+        },
+        "format": {
+          "joinCommentLines": false,
+          "formatComments": true
+       }
+    }
   }
 }
 ```
