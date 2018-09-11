@@ -164,11 +164,13 @@ to a default value shown below.
     "splitAttributes": false,
     "joinCDATALines": false,
     "joinCommentLines": false,
-    "formatComments": true
+    "formatComments": true,
+    "joinContentLines": false
   }
 }
 ```
  * **splitAttributes**: each attribute is formatted onto new line
- * **joinCDATALines**: content inside CDATA is normalized
- * **joinCommentLines**: content inside comment is normalized
+ * **joinCDATALines**: normalize content inside CDATA
+ * **joinCommentLines**: normalize content inside comments
  * **formatComments**: keep comment in relative position 
+ * **joinContentLines**: normalize content inside elements
