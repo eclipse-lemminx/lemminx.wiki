@@ -77,8 +77,8 @@ Here a sample of JSON request message for "initialize":
 }
 ```
 
- * client: true if LSP message must be sent to the client when logging.
- * file : file path of the logging.
+ * client: Should LSP message be sent to the client when logging.
+ * file : Path to the file for log messages to be output.
 
 ### Catalog
 
