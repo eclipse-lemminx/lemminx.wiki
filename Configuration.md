@@ -25,12 +25,14 @@ Settings on changed must follow this JSON format:
     "exampleFormat1": true,
     "exampleFormat2": 3
     All options listed below
+  },
+  "capabilities": {
+    "formatting": false
   }
 }
 ```
-Settings on initialization will be the same as above but
-will additionally be nested in a JSON with  
-key = "settings".
+Settings on initialization will be the same as above but will additionally  
+be nested in a JSON with key = "settings".
   
   
 Here a sample of JSON request message for "initialize": 
@@ -174,3 +176,23 @@ to a default value shown below.
  * **joinCommentLines**: normalize content inside comments
  * **formatComments**: keep comment in relative position 
  * **joinContentLines**: normalize content inside elements
+
+### Capabilities
+
+If a capability is sent from the client on 'initialize' indicating it  
+supports 'dynamicRegistration' then the server can support enabling/disabling  
+of the capability by the following:
+
+ * **Note:** all dynamicRegistration capabilities are by default, true.
+
+```json
+{
+  ...
+  "capabilities": {
+    "formatting": true
+  }
+}
+```
+Supported enabling/disabling:
+
+ * **formatting**
