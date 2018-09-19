@@ -76,7 +76,7 @@ Here a sample of JSON request message for "initialize":
 {
   ...
   "logs": {
-    "client": true
+    "client": true,
     "file": "path/to/file"
   }
 }
