@@ -28,6 +28,9 @@ Settings on changed must follow this JSON format:
   },
   "capabilities": {
     "formatting": false
+  },
+  "completion": {
+    "autoCloseTags": true
   }
 }
 ```
@@ -196,3 +199,20 @@ of the capability by the following:
 Supported enabling/disabling:
 
  * **formatting**
+
+### Completion
+
+ * **Note:** all completion settings are by default, true.
+
+```json
+{
+  ...
+  "completion": {
+    "autoCloseTags": true
+  }
+}
+```
+* **autoCloseTags:** When a start tag is typed the closing tag is automatically inserted as well,  
+                    also schema completion will auto close tags if this is enabled.                     
+
+
