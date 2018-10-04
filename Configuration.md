@@ -166,6 +166,7 @@ to a default value shown below.
 {
   ...
   "format": {
+    "enabled": true,
     "splitAttributes": false,
     "joinCDATALines": false,
     "joinCommentLines": false,
@@ -174,6 +175,7 @@ to a default value shown below.
   }
 }
 ```
+ * **enabled**: is able to format document
  * **splitAttributes**: each attribute is formatted onto new line
  * **joinCDATALines**: normalize content inside CDATA
  * **joinCommentLines**: normalize content inside comments
