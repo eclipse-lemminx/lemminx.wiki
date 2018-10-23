@@ -31,7 +31,8 @@ Settings on changed must follow this JSON format:
   },
   "completion": {
     "autoCloseTags": true
-  }
+  },
+  "useCache": true
 }
 ```
 Settings on initialization will be the same as above but will additionally  
@@ -215,6 +216,17 @@ Supported enabling/disabling:
 }
 ```
 * **autoCloseTags:** When a start tag is typed the closing tag is automatically inserted as well,  
-                    also schema completion will auto close tags if this is enabled.                     
+                    also schema completion will auto close tags if this is enabled.     
+
+### Caching
+
+Determines if schema's are cached on the system
+
+```json
+{
+  ...
+  "useCache": true
+}
+```                
 
 
