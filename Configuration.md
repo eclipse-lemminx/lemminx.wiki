@@ -172,7 +172,8 @@ to a default value shown below.
     "joinCDATALines": false,
     "joinCommentLines": false,
     "formatComments": true,
-    "joinContentLines": false
+    "joinContentLines": false,
+    "spaceBeforeEmptyCloseTag": true
   }
 }
 ```
@@ -182,6 +183,7 @@ to a default value shown below.
  * **joinCommentLines**: normalize content inside comments
  * **formatComments**: keep comment in relative position 
  * **joinContentLines**: normalize content inside elements
+ * **spaceBeforeEmptyCloseTag**: insert whitespace before self closing tag end bracket
 
 ### Capabilities
 
