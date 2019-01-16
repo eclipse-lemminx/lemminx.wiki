@@ -8,32 +8,40 @@ TODO...
 	java -classpath ... org.eclipse.lsp4xml.XMLServerLauncher
 ```
 
+## Existing Implementations
+
+To see how current implementations of this language server send configurations,
+refer to [VSCode XML](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-xml).
+
+1. Go to preferences and set `xml.trace.server` to `verbose`
+2. With an XML file open, go to View -> Output -> XML Support (top right drop down menu)
+3. Ctrl + f, and search for 'workspace/didChangeConfiguration'
+
 ## Settings
 
 Settings on changed must follow this JSON format:
 
 ```json
-{
-  "catalogs": [
-    "catalog.xml",
-    "catalog2.xml"
-  ],
-  "logs": {
-    "client": true
-  },
-  "format": {
-    "exampleFormat1": true,
-    "exampleFormat2": 3
-    All options listed below
-  },
-  "capabilities": {
-    "formatting": false
-  },
-  "completion": {
-    "autoCloseTags": true
-  },
-  "useCache": true
-}
+"settings": {
+  "xml": {
+    "trace": {
+      "server": "verbose"
+    },
+    "catalogs": [],
+    "logs": {
+      "client": true,
+      "file": "/home/.../lsp4xml.log"
+    },
+    "format": {
+      "splitAttributes": true,
+      "joinCDATALines": false,
+      "joinContentLines": false,
+      "joinCommentLines": false,
+      "spaceBeforeEmptyCloseTag": false,
+      "enabled": true
+    }
+  }
+}  
 ```
 Settings on initialization will be the same as above but will additionally  
 be nested in a JSON with key = "settings".
@@ -43,25 +51,34 @@ Here a sample of JSON request message for "initialize":
 
 ```json
 {
-  "jsonrpc": "2.0",
-  "id": "1",
-  "method": "initialize",
-  "params": {
-    "processId": 17880,
-    "rootPath": "test/",
-    "rootUri": "/test/",
-    "initializationOptions": {
-      "settings": {
-        "catalogs": [
-          "catalog.xml",
-          "catalog2.xml"
-        ],
-        "logs": {
-          "client": true
-        },
-        "format": {
-          "joinCommentLines": false,
-          "formatComments": true
+  "jsonrpc":"2.0",
+  "id":"1",
+  "method":"initialize",
+  "params":{
+    "processId":17880,
+    "rootPath":"test/",
+    "rootUri":"/test/",
+    "initializationOptions":{
+      "settings":{
+        "xml":{
+          "trace":{
+            "server":"verbose"
+          },
+          "catalogs":[
+
+          ],
+          "logs":{
+            "client":true,
+            "file":"/home/.../lsp4xml.log"
+          },
+          "format":{
+            "splitAttributes":true,
+            "joinCDATALines":false,
+            "joinContentLines":false,
+            "joinCommentLines":false,
+            "spaceBeforeEmptyCloseTag":false,
+            "enabled":true
+          }
         }
       }
     }
