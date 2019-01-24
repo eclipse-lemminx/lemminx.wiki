@@ -19,7 +19,7 @@ refer to [VSCode XML](https://marketplace.visualstudio.com/items?itemName=redhat
 
 ## Settings
 
-Settings on changed must follow this JSON format:
+Settings for **didChangeConfiguration** and **initializationOptions** must follow this JSON format:
 
 ```json
 "settings": {
@@ -43,7 +43,6 @@ Settings on changed must follow this JSON format:
   }
 }  
 ```
-Settings on **initialization** will be the same as above.
   
   
 Here a sample of JSON request message for "initialize": 
