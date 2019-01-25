@@ -246,4 +246,23 @@ Determines if schema's are cached on the system
 }
 ```                
 
+### Validation
+
+Ability to enable/disable validation.
+
+```json
+{
+  ...
+  "validation": {
+    "noGrammar": "hint",
+    "enabled": true,
+    "schema": true
+  }
+}
+```
+
+* **noGrammar:** The message severity when a document has no associated grammar.  
+  Values: ["ignore", "hint", "info", "warning", "error"] 
+* **enabled:** True to enable all validation/diagnostics. Else false.
+* **schema:** True to enable all schema validation/diagnostics. Else false.  
 
